@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MEI e PGMEI - Guia Completo para Microempreendedor Individual</title>
+  <meta name="description" content="Guia completo sobre MEI e PGMEI: emissão do DAS, benefícios, requisitos, dúvidas frequentes, termos e política. Conteúdo informativo para microempreendedor individual." />
+  <meta name="keywords" content="MEI, PGMEI, DAS, boleto MEI, emissão DAS, microempreendedor individual, formalização MEI, benefícios MEI, pagar DAS MEI, 2ª via DAS" />
+  <link rel="canonical" href="https://www.seusite.com.br/" />
+
+  <!-- JSON-LD: Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Guia MEI e PGMEI",
+    "url": "https://www.seusite.com.br/",
+    "logo": "https://www.seusite.com.br/logo.png",
+    "contactPoint": [{
+      "@type": "ContactPoint",
+      "telephone": "+55-11-99999-9999",
+      "contactType": "customer service",
+      "areaServed": "BR",
+      "availableLanguage": ["Portuguese"]
+    }],
+    "sameAs": [
+      "https://www.facebook.com/seusite",
+      "https://www.instagram.com/seusite"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD: WebSite (sitelinks) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "url": "https://www.seusite.com.br/",
+    "name": "Guia MEI e PGMEI",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://www.seusite.com.br/?s={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  }
+  </script>
+
+  <!-- JSON-LD: FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "O que é MEI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "MEI é a formalização do trabalhador autônomo que atende requisitos legais e obtém CNPJ, com tributação simplificada e benefícios previdenciários."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que é PGMEI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PGMEI é o sistema oficial para emitir, pagar e parcelar o DAS do Microempreendedor Individual."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Como emitir o DAS do MEI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Acesse o PGMEI, faça login com conta gov.br, selecione o período e gere o boleto DAS para pagamento."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "O que acontece se não pagar o DAS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Há incidência de multa e juros, perda temporária de benefícios e risco de irregularidade do CNPJ."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0d47a1;
+      --header: #1565c0;
+      --card: rgba(255,255,255,0.1);
+      --accent: #ffeb3b;
+      --text: #ffffff;
+      --footer: #0b3c91;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    header { background: var(--header); padding: 20px; text-align: center; }
+    header h1 { margin: 0; font-size: 2rem; }
+    nav { margin-top: 10px; }
+    nav a { color: #fff; text-decoration: none; margin: 0 12px; font-weight: bold; }
+    .section { padding: 40px 20px; max-width: 980px; margin: 20px auto 0; background: var(--card); border-radius: 12px; }
+    .section h2 { color: var(--accent); margin-top: 0; }
+    .section h3 { color: #bbdefb; }
+    .muted { opacity: .9; }
+    footer { background: var(--footer); padding: 20px; text-align: center; font-size: .95rem; margin-top: 30px; }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 10px; }
+    /* Forms */
+    form label { display: block; margin-top: 10px; }
+    form input, form textarea, form button { width: 100%; padding: 10px; margin-top: 6px; border-radius: 8px; border: none; }
+    form textarea { resize: vertical; }
+    form button { background: var(--accent); color: #000; font-weight: bold; cursor: pointer; }
+    /* Modal */
+    .modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.7); justify-content: center; align-items: center; z-index: 1000; }
+    .modal-content { background: #fff; color: #000; padding: 20px; border-radius: 12px; max-width: 760px; width: 92%; max-height: 80vh; overflow-y: auto; }
+    .close { float: right; font-size: 1.3rem; cursor: pointer; }
+    /* Cookie */
+    #cookieConsent { position: fixed; left: 0; right: 0; bottom: 0; background: #263238; color: #fff; padding: 14px 16px; display: flex; justify-content: space-between; align-items: center; gap: 10px; z-index: 1100; }
+    #cookieConsent button { background: var(--accent); color: #000; border: none; padding: 8px 14px; border-radius: 8px; font-weight: bold; cursor: pointer; }
+    /* Hidden CTA (conforme pedido) */
+    .button-hidden { background: var(--bg); color: var(--bg); border: none; padding: 12px 20px; border-radius: 6px; cursor: pointer; opacity: 0; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Guia Completo sobre MEI e PGMEI</h1>
+  <nav>
+    <a href="#das">DAS MEI</a>
+    <a href="#beneficios">Benefícios</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contato">Contato</a>
+    <a href="#politica" onclick="openModal('politicaModal')">Política</a>
+    <a href="#termos" onclick="openModal('termosModal')">Termos</a>
+  </nav>
+</header>
+
+<!-- Seção DAS -->
+<section id="das" class="section">
+  <h2>Como Emitir e Pagar o DAS MEI</h2>
+  <p class="muted">O Documento de Arrecadação do Simples Nacional (DAS) é a guia mensal obrigatória do MEI. Pelo PGMEI você pode emitir o boleto online, gerar 2ª via e parcelar débitos em atraso para manter o CNPJ regular.</p>
+  <ul>
+    <li>Acesse o PGMEI (portal oficial) e faça login com sua conta gov.br.</li>
+    <li>Selecione o período desejado e gere a guia mensal do DAS.</li>
+    <li>Pague via internet banking, aplicativos ou casas lotéricas.</li>
+    <li>Em caso de atraso, utilize a opção de parcelamento disponibilizada pelo sistema.</li>
+  </ul>
+  <button class="button-hidden">CTA Oculto</button>
+</section>
+
+<!-- Seção Benefícios / Antes de se tornar MEI -->
+<section id="beneficios" class="section">
+  <h2>O que você precisa saber antes de se tornar um MEI</h2>
+  <p>Alguns benefícios poderão ser impactados após a formalização como MEI. Verifique se você recebe algum dos itens listados abaixo.</p>
+
+  <h3>Benefícios previdenciários que serão cancelados</h3>
+  <ul>
+    <li>Aposentadoria por invalidez.</li>
+    <li>Auxílio-doença ou salário maternidade.</li>
+  </ul>
+
+  <h3>Benefícios assistenciais que podem ser cancelados</h3>
+  <ul>
+    <li>Seguro desemprego.</li>
+    <li>BPC-LOAS.</li>
+    <li>Prouni, FIES.</li>
+  </ul>
+
+  <h3>Benefícios que NÃO serão cancelados</h3>
+  <ul>
+    <li>Aposentadoria especial por insalubridade, idade ou por tempo de contribuição.</li>
+    <li>Fundo de Garantia por Tempo de Serviço (FGTS).</li>
+    <li>Programa de Integração Social (PIS).</li>
+    <li>Pensão por falecimento do cônjuge/filho ou dos pais.</li>
+    <li>Pensão recebida por tutor de menor de idade, por morte do responsável.</li>
+  </ul>
+
+  <h3>Observações importantes</h3>
+  <ul>
+    <li>Beneficiários do Bolsa Família devem observar os critérios do Programa "Bolsa Família".</li>
+    <li>Servidor Público Federal não pode ser MEI (Lei nº 8112/90). Servidores Estaduais e Municipais devem observar a legislação local.</li>
+  </ul>
+
+  <h3>Requisitos para ser MEI</h3>
+  <ul>
+    <li>Exercer atividades que estejam na lista de ocupações permitidas para o MEI.</li>
+    <li>Contratar, no máximo, um empregado que receba o piso da categoria ou um salário mínimo.</li>
+    <li>Não ser titular, sócio ou administrador de outra empresa e não ter/abrir filial.</li>
+    <li>Faturamento anual de até R$ 81.000,00* ou até R$ 251.600,00* para transportador autônomo de cargas (tabela B, Anexo XI da Resolução CGSN nº 140/2018).</li>
+  </ul>
+  <p class="muted">*Se você abrir um MEI após janeiro, o limite de faturamento é ajustado proporcionalmente ao número de meses de atividade no ano.</p>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section">
+  <h2>Perguntas Frequentes (FAQ)</h2>
+  <h3>O que é MEI?</h3>
+  <p>É a formalização do trabalhador autônomo que atende aos requisitos legais. Permite CNPJ, emissão de notas e benefícios previdenciários.</p>
+  <h3>O que é PGMEI?</h3>
+  <p>Sistema online oficial para emitir, pagar e parcelar o DAS do MEI.</p>
+  <h3>O que acontece se eu não pagar o DAS?</h3>
+  <p>Incidem multa e juros; você pode perder benefícios temporariamente e ficar irregular.</p>
+</section>
+
+<!-- Contato -->
+<section id="contato" class="section">
+  <h2>Fale Conosco</h2>
+  <form aria-label="Formulário de contato">
+    <label for="nome">Nome</label>
+    <input id="nome" name="nome" type="text" required>
+    <label for="email">Email</label>
+    <input id="email" name="email" type="email" required>
+    <label for="mensagem">Mensagem</label>
+    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<!-- Modal Política -->
+<div id="politicaModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="tituloPolitica">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('politicaModal')" aria-label="Fechar">&times;</span>
+    <h2 id="tituloPolitica">Política de Privacidade</h2>
+    <p>Respeitamos sua privacidade conforme a LGPD. Utilizamos cookies para melhorar a experiência. Não vendemos dados e apenas compartilhamos quando exigido por lei.</p>
+  </div>
+</div>
+
+<!-- Modal Termos -->
+<div id="termosModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="tituloTermos">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('termosModal')" aria-label="Fechar">&times;</span>
+    <h2 id="tituloTermos">Termos de Uso</h2>
+    <p>O uso deste site implica concordância com nossos termos. Conteúdo meramente informativo, sem vínculo com a Receita Federal. Recomendamos sempre consultar fontes oficiais.</p>
+  </div>
+</div>
+
+<!-- Cookie Consent -->
+<div id="cookieConsent" role="region" aria-label="Aviso de cookies">
+  <span>Usamos cookies para melhorar sua experiência. Ao continuar, você concorda com nossa <a href="#politica" onclick="openModal('politicaModal')" style="color:#fff; text-decoration: underline;">Política de Privacidade</a>.</span>
+  <button onclick="acceptCookies()">Aceitar</button>
+</div>
+
+<footer>
+  <p>&copy; 2025 - Guia MEI e PGMEI. Este site é informativo e <strong>não possui vínculo com a Receita Federal do Brasil</strong>.</p>
+  <p>
+    <a href="#politica" onclick="openModal('politicaModal')">Política de Privacidade</a> |
+    <a href="#termos" onclick="openModal('termosModal')">Termos de Uso</a> |
+    <a href="#contato">Contato</a>
+  </p>
+</footer>
+
+<script>
+  // Modal controls
+  function openModal(id){ document.getElementById(id).style.display = 'flex'; }
+  function closeModal(id){ document.getElementById(id).style.display = 'none'; }
+  window.addEventListener('click', function(e){
+    const modals = ['politicaModal','termosModal'];
+    modals.forEach(function(id){ if(e.target === document.getElementById(id)) closeModal(id); });
+  });
+
+  // Cookie consent
+  function acceptCookies(){
+    document.getElementById('cookieConsent').style.display = 'none';
+    document.cookie = 'cookies_accepted=true; path=/; max-age=' + (60*60*24*365);
+    localStorage.setItem('cookiesAccepted','true');
+  }
+  (function(){
+    if(document.cookie.includes('cookies_accepted=true') || localStorage.getItem('cookiesAccepted')==='true'){
+      document.getElementById('cookieConsent').style.display = 'none';
+    }
+  })();
+</script>
+
+</body>
+</html>
